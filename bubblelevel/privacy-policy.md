@@ -2,8 +2,7 @@
 
 Effective from 2027-01-01
 
-This privacy policy is about the Bubble Level app for Android, called Poziomica in Polish (the "app"), made by Marcin
-Wróbel (the "Service Provider").
+This privacy policy is about the Bubble Level app for Android, made by Marcin Wróbel (the "Service Provider").
 
 In short:
 
